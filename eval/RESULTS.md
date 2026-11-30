@@ -10,9 +10,9 @@ Regenerated weekly by `.github/workflows/eval.yml`.
 | repo | shape | namespaces | mean saved | range | lint |
 |------|-------|-----------:|-----------:|-------|------|
 | [obra/superpowers](https://github.com/obra/superpowers) | skills-pack | 8 | 77% | 59-95% | ok |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | skills-pack | 8 | 83% | 52-98% | ok |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | skills-pack | 9 | 85% | 52-97% | ok |
 | [anthropics/skills](https://github.com/anthropics/skills) | skills-pack | 9 | 55% | 4-99% | FAIL |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skills-pack | 7 | 88% | 69-97% | warn |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skills-pack | 7 | 88% | 69-98% | warn |
 | [blader/humanizer](https://github.com/blader/humanizer) | agent-skill | 3 | 91% | 87-94% | ok |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | knowledge-graph | 10 | 78% | 0-99% | ok |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | web-app | 8 | 91% | 76-99% | ok |
@@ -30,4 +30,4 @@ Regenerated weekly by `.github/workflows/eval.yml`.
 
 **Corpus mean: 74% of search-output bytes saved across 18 repos.**
 
-Last run: 2026-11-23 (UTC)
+Last run: 2026-11-30 (UTC)
